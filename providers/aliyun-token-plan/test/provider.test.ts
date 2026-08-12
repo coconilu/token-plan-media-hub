@@ -13,7 +13,7 @@ describe("AliyunTokenPlanProvider", () => {
           max_tokens: number;
         };
         expect(body).toMatchObject({
-          model: "qwen3.8-max-preview",
+          model: "qwen3.8-max",
           messages: [{ role: "user", content: "fixture" }],
           temperature: 0.2,
           max_tokens: 128,
@@ -39,7 +39,7 @@ describe("AliyunTokenPlanProvider", () => {
       { credential: "sk-sp-synthetic", credentialMode: "token_plan" },
       {
         capability: "text.generate",
-        model: "qwen3.8-max-preview",
+        model: "qwen3.8-max",
         credentialMode: "token_plan",
         parameters: {
           prompt: "fixture",

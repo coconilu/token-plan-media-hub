@@ -2,10 +2,10 @@
   "$schema": "./model-registry.schema.json",
   "provider": "aliyun-token-plan",
   "region": "cn-beijing",
-  "verifiedAt": "2026-07-27",
+  "verifiedAt": "2026-08-12",
   "models": [
     {
-      "id": "qwen3.8-max-preview",
+      "id": "qwen3.8-max",
       "capabilities": ["text.generate"],
       "recommendedFor": ["text.generate"],
       "credentialModes": ["token_plan"],
@@ -41,7 +41,7 @@
       },
       "source": {
         "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
-        "verifiedAt": "2026-07-26"
+        "verifiedAt": "2026-08-12"
       }
     },
     {

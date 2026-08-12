@@ -94,7 +94,7 @@ async function main(argv: string[]): Promise<void> {
     writeJson(
       await submit(options, {
         capability: "text.generate",
-        model: options.values.model ?? "qwen3.8-max-preview",
+        model: options.values.model ?? "qwen3.8-max",
         credentialMode: credentialModeOr(
           options.values["credential-mode"],
           "token_plan",
@@ -309,7 +309,7 @@ function usage(): string {
     "Usage:",
     "  tp-media registry validate",
     "  tp-media models list [--capability <name>] [--credential-mode <mode>]",
-    "  tp-media text generate --prompt <text> [--model qwen3.8-max-preview]",
+    "  tp-media text generate --prompt <text> [--model qwen3.8-max]",
     "  tp-media image generate --prompt <text> [--model <id>]",
     "  tp-media video generate --prompt <text> [--duration 5]",
     "  tp-media speech synthesize --text <text> [--voice Cherry]",

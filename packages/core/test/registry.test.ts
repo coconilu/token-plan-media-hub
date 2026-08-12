@@ -52,7 +52,7 @@ describe("model registry", () => {
           ),
         ),
       ).toEqual({
-        "text.generate": "qwen3.8-max-preview",
+        "text.generate": "qwen3.8-max",
         "image.generate": "wan2.7-image",
         "video.text_to_video": "happyhorse-1.1-t2v",
         "speech.synthesize": "qwen3-tts-flash",
@@ -185,7 +185,7 @@ describe("model registry", () => {
     expect(
       effectiveAvailability(
         result.registry.models[0]!,
-        new Date("2026-09-01T00:00:00.000Z"),
+        new Date("2026-10-01T00:00:00.000Z"),
         30,
       ),
     ).toBe("stale");
