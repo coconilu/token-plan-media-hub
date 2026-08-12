@@ -86,7 +86,7 @@ server.registerTool(
     title: "生成文本",
     description: "使用推荐的 Qwen 文本模型生成内容并写入本地产物库。",
     inputSchema: {
-      model: z.string().default("qwen3.8-max-preview"),
+      model: z.string().default("qwen3.8-max"),
       credential_mode: credentialModeSchema.default("token_plan"),
       prompt: z.string().min(1),
       temperature: z.number().min(0).max(2).default(0.7),

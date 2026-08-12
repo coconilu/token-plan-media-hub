@@ -1,12 +1,13 @@
 # 官方来源与事实基线
 
-核对日期：2026-07-27。
+核对日期：2026-08-12。
 
 本文件只记录产品设计所需的最小事实。Dashboard 中的模型说明应保存简短转述、来源 URL 与 `verified_at`，不复制整段官方文档。
 
 | 事实 | 当前基线 | 官方来源 |
 |---|---|---|
 | Token Plan | Credits 统一计量；支持多种编程/Agent 工具；目前限定华北2（北京） | https://help.aliyun.com/zh/model-studio/token-plan-overview |
+| Qwen3.8 正式版 | 正式模型 ID 为 `qwen3.8-max`；`qwen3.8-max-preview` 已结束预览，旧 ID 暂由服务自动路由到正式版，官方建议更新配置 | https://help.aliyun.com/zh/model-studio/token-plan-personal-overview |
 | API Key 管理 | Token Plan 与按量付费凭据统一在千问AI平台 API Key 页面管理 | https://platform.qianwenai.com/home/api-keys |
 | 用量查看 | Token Plan 个人版采用 5 小时、7 天双额度窗口；Token Plan 与按量付费使用各自的官方用量页面。公开的 Model Studio OpenAPI 目录未列出可由 `sk-sp-` Key 查询套餐实时用量的接口 | https://platform.qianwenai.com/home/billing/subscription/token-plan-individual；https://platform.qianwenai.com/home/billing/pay-as-you-go；https://api.aliyun.com/document/ModelStudio/2026-02-10 |
 | Agent 多模态接入 | 图片/视频通过 Skill、Slash Command 或 Agent 扩展；官方给出 Claude Code 示例 | https://help.aliyun.com/zh/model-studio/token-plan-multimodal-gen |
