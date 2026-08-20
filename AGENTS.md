@@ -5,6 +5,7 @@
 - 默认使用中文维护用户可见文档；公共接口、Schema 和代码标识使用英文。
 - `model-registry/` 是模型能力与官方来源的唯一事实入口，Skill 不重复硬编码模型参数。
 - Agent 适配器必须保持薄：不得各自实现一套图片、视频或语音调用逻辑。
+- 可发布的 Agent 平台集成放在 `integrations/`（如 `integrations/dsh/` 的 DSH Bundle）；集成包只携带启动入口与策略胶水，不复制 Media Core、Provider 或模型能力表。
 - MCP、CLI 和 Dashboard 必须调用同一个 `packages/core`。
 - 所有外部模型能力先区分 `documented`、`probe_required`、`verified`、`unavailable`。
 - 禁止把聊天记录当作任务或产物的唯一存储。

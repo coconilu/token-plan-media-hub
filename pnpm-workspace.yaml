@@ -2,6 +2,7 @@ packages:
   - "packages/*"
   - "providers/*"
   - "apps/*"
+  - "integrations/*"
 
 allowBuilds:
   esbuild: true

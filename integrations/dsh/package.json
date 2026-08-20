@@ -1,0 +1,47 @@
+{
+  "name": "@token-plan-media-hub/dsh",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness (DSH) bundle for Token Plan Media Hub: bridges the Media Hub MCP server into a DSH profile with a fail-closed approval policy.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "dist/mcp-entry.mjs",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build-entry.mjs",
+    "prepack": "node scripts/build-entry.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-mcp-client": "0.1.0-rc.6"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coconilu/token-plan-media-hub.git",
+    "directory": "integrations/dsh"
+  },
+  "keywords": [
+    "dsh-bundle",
+    "deepseek-harness",
+    "mcp",
+    "token-plan-media-hub"
+  ]
+}
