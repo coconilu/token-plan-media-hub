@@ -1,0 +1,15 @@
+# Token Plan Media Hub DSH bundle patch.
+#
+# Applied when a DSH profile lists `@token-plan-media-hub/dsh` in
+# `dsh.profile.bundles` (after `@deepseek-ai/dsh-base`, before the profile's
+# own cordis.patch.yml and any --patch overlays).
+#
+# The row mounts the bundle's own Cordis plugin. The plugin resolves the
+# self-contained MCP entry shipped in this package (dist/mcp-entry.mjs),
+# bridges it through @deepseek-ai/dsh-mcp-client under the stable server name
+# `token_plan_media`, and installs the approval policy for the
+# `mcp__token_plan_media__*` tools. See README.md for the policy table.
+
+- insert:
+    - id: token-plan-media-hub
+      name: '@token-plan-media-hub/dsh'
